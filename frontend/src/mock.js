@@ -163,7 +163,7 @@ export const team = [
     role: "Service Engineer",
     specialization: "OPD Instruments",
     experience: "10+ Years",
-    image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&q=80",
+    image: "https://customer-assets.emergentagent.com/job_ophthalmic-service/artifacts/1gwjouyy_IMG20220812120911.jpg",
     bio: "Expert in all OPD instruments related to eye care"
   }
 ];
