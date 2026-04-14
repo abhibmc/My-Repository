@@ -61,7 +61,7 @@ export const refurbishedEquipment = [
     originalPrice: 450000,
     condition: "Excellent",
     warranty: "6 Months",
-    image: "https://images.unsplash.com/photo-1631815589968-fdb09a223b1e?w=500&q=80",
+    image: "https://images.unsplash.com/photo-1679496124670-c6531b10091a?w=500&q=80",
     inStock: true,
     year: 2018,
     description: "Fully refurbished with calibration certificate"
@@ -75,7 +75,7 @@ export const refurbishedEquipment = [
     originalPrice: 550000,
     condition: "Like New",
     warranty: "12 Months",
-    image: "https://images.unsplash.com/photo-1583324113626-70df0f4deaab?w=500&q=80",
+    image: "https://images.pexels.com/photos/5752274/pexels-photo-5752274.jpeg?w=500&q=80",
     inStock: true,
     year: 2019,
     description: "Premium refurbished unit with full warranty"
@@ -89,7 +89,7 @@ export const refurbishedEquipment = [
     originalPrice: 400000,
     condition: "Excellent",
     warranty: "6 Months",
-    image: "https://images.unsplash.com/photo-1579154341876-89fcd4fc9e5b?w=500&q=80",
+    image: "https://images.unsplash.com/photo-1766310549795-dd0fc75d499f?w=500&q=80",
     inStock: true,
     year: 2017,
     description: "Completely serviced with new optics"
@@ -103,7 +103,7 @@ export const refurbishedEquipment = [
     originalPrice: 350000,
     condition: "Good",
     warranty: "3 Months",
-    image: "https://images.unsplash.com/photo-1582719366274-e8c9b8c3e4e1?w=500&q=80",
+    image: "https://images.pexels.com/photos/8875641/pexels-photo-8875641.jpeg?w=500&q=80",
     inStock: false,
     year: 2016,
     description: "Certified refurbished unit"
@@ -117,7 +117,7 @@ export const refurbishedEquipment = [
     originalPrice: 950000,
     condition: "Excellent",
     warranty: "12 Months",
-    image: "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=500&q=80",
+    image: "https://images.unsplash.com/photo-1682663947127-ac9d59d7f312?w=500&q=80",
     inStock: true,
     year: 2020,
     description: "Premium quality with imaging software"
@@ -131,7 +131,7 @@ export const refurbishedEquipment = [
     originalPrice: 850000,
     condition: "Like New",
     warranty: "12 Months",
-    image: "https://images.unsplash.com/photo-1530026405186-ed1f139313f8?w=500&q=80",
+    image: "https://images.unsplash.com/photo-1574232889174-1a6051231cf6?w=500&q=80",
     inStock: true,
     year: 2019,
     description: "Complete service with laser calibration"
