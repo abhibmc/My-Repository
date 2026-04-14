@@ -154,7 +154,7 @@ export const team = [
     role: "Senior Engineer",
     specialization: "Zeiss Equipment",
     experience: "10+ Years",
-    image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80",
+    image: "https://customer-assets.emergentagent.com/job_ophthalmic-service/artifacts/49n2tt7i_WhatsApp%20Image%202026-04-14%20at%208.36.08%20PM.jpeg",
     bio: "Specialized in Zeiss optical equipment servicing"
   },
   {
