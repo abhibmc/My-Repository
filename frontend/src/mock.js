@@ -145,7 +145,7 @@ export const team = [
     role: "CEO & Senior Engineer",
     specialization: "Nidek and Topcon Equipment",
     experience: "15+ Years",
-    image: "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&q=80",
+    image: "https://customer-assets.emergentagent.com/job_ophthalmic-service/artifacts/x13yam1f_Untitled.png",
     bio: "Expert in Nidek and Topcon equipment repair and maintenance"
   },
   {
